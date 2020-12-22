@@ -3,5 +3,5 @@
 * O objetivo principal é facilitar a geração desse documento e deixar o sistema para que estudantes de Engenharia de Software possam utilizá-lo como ferramenta de estudo.
 
 ## Sumário
-* [Introdução](https://github.com/filipeas/reqm/wiki/1--Introduction)
+* [Introdução](https://github.com/filipeas/reqm/wiki/1---Introduction)
 * [Definição de requisitos](https://github.com/filipeas/reqm/wiki/2---Definition-of-requirements)
