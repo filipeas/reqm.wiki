@@ -4,3 +4,4 @@
 
 ## Sumário
 * [Introdução](https://github.com/filipeas/reqm/wiki/Introduction)
+* [Definição de requisitos](https://github.com/filipeas/reqm/wiki/Definition-of-requirements)
